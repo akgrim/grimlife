@@ -22,7 +22,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/).
 - Verified in browser: mute-before-start UI flow, Studio dialog & Share button, all 3 hidden GL portfolio unlocks (`G`+`L` keys, `G`+`L` wordmark, 3.5 s black-hole singularity hold), `+`/`-` pixel sizing, 220 ms scroll-wheel cooldown, `#stats`/`#portal`/`#brand` spacing, and `#full` button press.
 - Verified via deterministic Node unit tests against extracted `index.html` code: `sound.init()` mute gain = 0, and `meter()` across 145→60 Hz, 145→120 Hz, 60→145 Hz, real 145 Hz GPU overload, and hidden-tab 2 fps throttling.
 - Launcher check (`launch.py --check`) passed and root `GrimLIFE.html` matches `versions\v0.1.0\index.html`.
-- Not yet tested: `file://` direct launch, microphone, system audio, song file upload/drop, real touch devices, Firefox/Safari, and subjective audio/latency feel.
+- Edge, muted: opening `GrimLIFE.html` from `file://` and playing a song through the file picker, 144 fps.
+- Not yet tested: microphone, system audio, song drag and drop, real touch devices, Firefox/Safari, and subjective audio/latency feel.
 
 ## [v0.1.0] - 2026-12-22
 ### Added
