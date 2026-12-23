@@ -1,6 +1,6 @@
 # GrimLIFE
 
-A full-screen pixel visualizer on black. Up to 262,144 GPU particles form seven morphing worlds that react to the mouse and to sound. One HTML file, no dependencies, no build step.
+A full-screen, audio-reactive pixel experience on black — crafted by Art Piatek (GrimLIFE Design). Up to 262,144 GPU particles form seven morphing worlds that react to the mouse and to sound. One HTML file, no dependencies, no build step.
 
 ## Quick launch
 - Double-click `C:\=projects=\GrimLIFE\GrimLIFE.html` to run the last verified version (Chrome or Edge).
@@ -14,20 +14,21 @@ A full-screen pixel visualizer on black. Up to 262,144 GPU particles form seven 
 | `A` | Change worlds automatically |
 | `+` `-` or scroll | Pixel size |
 | `M` `F` `S` | Mute, fullscreen, performance readout |
+| `I`, `Esc` | Open/close GrimLIFE Studio info card |
 
 Sound sources: built-in generative music, microphone, system audio, or a song file (button or drag and drop).
 
 ## Development
 - Edit `index.html` and reload. There is nothing to install or build.
 - After verifying, copy it over the root `GrimLIFE.html` and run `debug\health-check.cmd`.
-- `window.grimlife` exposes `state`, `go(world)` and `frame(ms)` for testing.
+- `window.grimlife` exposes `state`, `go(world)`, `frame(ms)`, `gl` and `sound` for testing.
 
 ## GitHub
-No remote yet.
+https://github.com/akgrim/grimlife
 
 ## Known limitations
 - Needs WebGL2 with hardware acceleration.
 - Frame rate follows the display: 120 fps needs a 120 Hz or faster screen.
 - Microphone and system audio are blocked when the page is embedded, such as in a claude.ai artifact.
-- Microphone, system audio and song file input have not been tested yet.
-- Open bugs and untested areas are listed in `debug\HANDOFF.md`.
+- Microphone, system audio, song file input, `file://` direct launch, real touch devices and non-Chromium browsers have not been tested yet.
+- Details and current verification status are listed in `debug\HANDOFF.md`.

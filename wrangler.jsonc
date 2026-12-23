@@ -1,0 +1,8 @@
+{
+  "name": "grimlife",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  // Only index.html is published. It is copied into dist/ (git-ignored) before each deploy.
+  "build": { "command": "node -e \"const f=require('fs');f.rmSync('dist',{recursive:true,force:true});f.mkdirSync('dist');f.copyFileSync('index.html','dist/index.html')\"" },
+  "assets": { "directory": "./dist" }
+}
