@@ -1,0 +1,33 @@
+# GrimLIFE
+
+A full-screen pixel visualizer on black. Up to 262,144 GPU particles form seven morphing worlds that react to the mouse and to sound. One HTML file, no dependencies, no build step.
+
+## Quick launch
+- Double-click `C:\=projects=\GrimLIFE\GrimLIFE.html` to run the last verified version (Chrome or Edge).
+- Source and Git repository: `versions\v0.1.0\` (everything is in `index.html`).
+
+## Controls
+| Input | Action |
+|---|---|
+| Move / click / hold | Stir, shockwave, black hole (release to burst) |
+| `1`-`7`, `Space` | Pick a world, next world |
+| `A` | Change worlds automatically |
+| `+` `-` or scroll | Pixel size |
+| `M` `F` `S` | Mute, fullscreen, performance readout |
+
+Sound sources: built-in generative music, microphone, system audio, or a song file (button or drag and drop).
+
+## Development
+- Edit `index.html` and reload. There is nothing to install or build.
+- After verifying, copy it over the root `GrimLIFE.html` and run `debug\health-check.cmd`.
+- `window.grimlife` exposes `state`, `go(world)` and `frame(ms)` for testing.
+
+## GitHub
+No remote yet.
+
+## Known limitations
+- Needs WebGL2 with hardware acceleration.
+- Frame rate follows the display: 120 fps needs a 120 Hz or faster screen.
+- Microphone and system audio are blocked when the page is embedded, such as in a claude.ai artifact.
+- Microphone, system audio and song file input have not been tested yet.
+- Open bugs and untested areas are listed in `debug\HANDOFF.md`.

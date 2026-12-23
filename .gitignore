@@ -1,0 +1,13 @@
+﻿node_modules/
+.venv/
+venv/
+__pycache__/
+dist/
+build/
+target/
+.wrangler/
+*.log
+.env
+.env.local
+Thumbs.db
+.DS_Store
