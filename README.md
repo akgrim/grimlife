@@ -23,8 +23,10 @@ Sound sources: built-in generative music, microphone, system audio, or a song fi
 - After verifying, copy it over the root `GrimLIFE.html` and run `debug\health-check.cmd`.
 - `window.grimlife` exposes `state`, `go(world)`, `frame(ms)`, `gl` and `sound` for testing.
 
-## GitHub
-https://github.com/akgrim/grimlife
+## GitHub and hosting
+- Repository (public): https://github.com/akgrim/grimlife
+- Live site: https://grimlife.akp-grim.workers.dev
+- Deploy: run `wrangler deploy` in the version folder. Only `index.html` is published.
 
 ## Known limitations
 - Needs WebGL2 with hardware acceleration.

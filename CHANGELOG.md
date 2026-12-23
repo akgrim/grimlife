@@ -6,6 +6,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/).
 ## [Unreleased] - 2026-12-23
 ### Added
 - Cloudflare Workers setup: `wrangler.jsonc`, which publishes only `index.html`.
+- Live at https://grimlife.akp-grim.workers.dev and on GitHub at https://github.com/akgrim/grimlife.
 - Brand-promoting webpage polish: SEO & Open Graph metadata, inline SVG pixel favicon, an auto-hiding top-right `GrimLIFE` trigger that appears only after clicking to begin (keeping the opening particle-title screen completely minimal), and a zero-blur pure-black Studio dialog (`I` / `Esc`) featuring Art Piatek's brand overview, capabilities, Instagram, SoundCloud and a Share button.
 - Hidden GL portfolio portal (`https://gldesign.akp-grim.workers.dev/`) with three discovery paths (keyboard `G` then `L`, clicking `G` then `L` in the Studio dialog wordmark, or holding a black hole past 3.5 s to reach singularity) plus a synth chord chime and dismissible top portal pill.
 
