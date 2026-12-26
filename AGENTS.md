@@ -1,3 +1,7 @@
+<!-- project-manager:start -->
+**Library rules first.** If `../../../AGENTS.md` exists, read it before changing anything here. This checkout belongs to a library run by the Project Manager. The project rules below still apply.
+<!-- project-manager:end -->
+
 # GrimLIFE: guide for AI agents
 
 Read `C:\=projects=\AGENTS.md` first. Its workspace rules (folder layout, two copies of README and CHANGELOG, versioning, no pushing without being told) apply here. This file covers only the code.

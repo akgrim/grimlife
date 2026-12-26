@@ -34,3 +34,8 @@ Sound sources: built-in generative music, microphone, system audio, or a song fi
 - Microphone and system audio are blocked when the page is embedded, such as in a claude.ai artifact.
 - Microphone, system audio, song file input, `file://` direct launch, real touch devices and non-Chromium browsers have not been tested yet.
 - Details and current verification status are listed in `debug\HANDOFF.md`.
+
+## Windows launcher artwork
+
+The Windows icon is `branding/app.ico`. Keep the same artwork in launcher and installer builds.
+In the Projects workspace, run `debug\build-launcher.cmd` to rebuild `GrimLIFE.exe` and `debug\health-check.cmd` to check icon resources and the project. The builder tests the launch target before replacing the EXE.

@@ -4,6 +4,14 @@ All notable changes to **GrimLIFE** are documented in this file.
 Format follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased] - 2026-12-23
+
+### Changed
+- The Windows launcher uses the project artwork from `branding/app.ico`.
+
+### Verified
+- The launch target passed `--check`. All embedded icon sizes matched the ICO.
+
+## [Unreleased] - 2026-12-23
 ### Added
 - Cloudflare Workers setup: `wrangler.jsonc`, which publishes only `index.html`.
 - Live at https://grimlife.akp-grim.workers.dev and on GitHub at https://github.com/akgrim/grimlife.
